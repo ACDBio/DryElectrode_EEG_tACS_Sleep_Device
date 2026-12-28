@@ -94,7 +94,7 @@ This project is being developed with the assistance of Large Language Models (LL
 All hardware designs, firmware, and safety decisions remain the responsibility of the human author and should be independently verified.
 
 ---
-
+## Citation
 [![DOI](https://zenodo.org/badge/github/1514505746.svg)](https://doi.org/10.5281/zenodo.25708782)
 
 ## 📄 License
