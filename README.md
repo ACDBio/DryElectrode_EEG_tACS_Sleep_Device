@@ -1,4 +1,5 @@
-1-channel dry-electrode EEG + adjustable-frequency tACS research device optimized for sleep logging and closed-loop workflows with a cross-platform Flutter app for device control and another (desktop) flutter app with local LLM integration. !Research prototype, not a medical device.
+1-channel dry-electrode EEG (with driven right leg circuit) + adjustable-frequency tACS research device optimized for sleep logging and closed-loop workflows. The repo includes a cross-platform Flutter app for device control and another (desktop) flutter app with local LLM integration, kicad PCB designs, and Freecad projects for the 3d printed parts.
+!Research prototype, not a medical device.
 
 ## License
 
