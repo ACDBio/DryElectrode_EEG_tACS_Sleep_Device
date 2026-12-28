@@ -1,0 +1,12 @@
+{
+  "window_size": 64,
+  "sample_interval_ms": 10,
+  "inference_interval_ms": 100,
+  "class1_hold_time_ms": 3000,
+  "adc_pin": 34,
+  "use_raw_features": true,
+  "model_type": "both",
+  "active_model": "rf",
+  "dt_accuracy": 0.9,
+  "rf_accuracy": 0.9785714285714285
+}

@@ -1,0 +1,4 @@
+#ifndef ESP8266SAM_DEBUG_H
+#define ESP8266SAM_DEBUG_H
+#define DEBUG_ESP8266SAM_LIB 0
+#endif
