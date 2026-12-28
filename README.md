@@ -1,3 +1,5 @@
+1-channel dry-electrode EEG + adjustable-frequency tACS research device optimized for sleep with a cross-platform Flutter app. Open hardware/firmware; research prototype, not a medical device.
+
 ## License
 
 Copyright (c) 2026 ACDbio. All rights reserved.
