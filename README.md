@@ -95,6 +95,8 @@ All hardware designs, firmware, and safety decisions remain the responsibility o
 
 ---
 
+[![DOI](https://zenodo.org/badge/github/1514505746.svg)](https://doi.org/10.5281/zenodo.25708782)
+
 ## 📄 License
 
 Copyright (c) 2026 ACDbio. All rights reserved.
@@ -111,5 +113,6 @@ This project — including both source code and hardware design files — is sou
 Copyright (c) 2026 ACDbio
 Project: DryElectrode_EEG_tACS_Sleep_Device
 Source: https://github.com/ACDbio/DryElectrode_EEG_tACS_Sleep_Device
+DOI: https://doi.org/10.5281/zenodo.25708782
 Licensed under the PolyForm Noncommercial License 1.0.0.
 ```
